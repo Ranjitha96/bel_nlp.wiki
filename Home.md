@@ -1,6 +1,8 @@
 1. Web scrap articles from a columnist/editorial from news paper sources
-2. Monitor a directory for documents and summarize the doc
+2. Monitor a directory for documents and when new doc is copied , feed to model automatically and summarize the doc.
 3. Create a data pipeline for feeding into the summarize model created.
+
+Measure/validate the performance of the model.
 
 Document Author finding
 1. Train the model with labelled data using articles from various authors.
